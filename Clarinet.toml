@@ -1,0 +1,16 @@
+[project]
+name = "stacks-name-service"
+description = "Decentralized naming system for Stacks - register .stx domains"
+authors = ["serayd61"]
+telemetry = false
+cache_dir = ".cache"
+requirements = []
+
+[contracts.name-registry]
+path = "contracts/name-registry.clar"
+clarity_version = 3
+epoch = 3.0
+
+[repl.analysis]
+passes = ["check_checker"]
+
