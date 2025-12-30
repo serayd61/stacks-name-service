@@ -147,3 +147,10 @@ Contributions welcome! Please open an issue or PR.
 - [ENS (Ethereum Name Service)](https://ens.domains/)
 - [BNS (Bitcoin Name System)](https://docs.stacks.co/build-apps/references/bns)
 
+
+
+---
+## Stacks Name Service
+- ✅ Register .stx names
+- ✅ Name resolution
+- ✅ Transfer ownership
